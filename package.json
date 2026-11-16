@@ -1,26 +1,36 @@
 {
-  "name": "nuxt-app",
+  "name": "nuxt-ui-template-portfolio",
   "private": true,
   "type": "module",
   "scripts": {
     "build": "nuxt build",
     "dev": "nuxt dev",
-    "generate": "nuxt generate",
     "preview": "nuxt preview",
-    "postinstall": "nuxt prepare"
-  },
-  "devDependencies": {
-    "nuxt": "^3.9.3",
-    "nuxt-icon": "^0.6.8",
-    "sass": "^1.70.0",
-    "sass-loader": "^14.0.0",
-    "vue": "^3.4.14",
-    "vue-router": "^4.2.5"
+    "postinstall": "nuxt prepare",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "typecheck": "nuxt typecheck"
   },
   "dependencies": {
-    "@emailjs/browser": "^4.1.0",
-    "@pinia/nuxt": "^0.5.1",
-    "pinia": "^2.1.7",
-    "vue3-carousel-nuxt": "^1.1.0"
-  }
+    "@iconify-json/lucide": "^1.2.155",
+    "@iconify-json/simple-icons": "^1.2.102",
+    "@nuxt/content": "^3.16.2",
+    "@nuxt/image": "^2.2.1",
+    "@nuxt/ui": "^4.12.0",
+    "@takumi-rs/core": "^2.20.0",
+    "@vueuse/nuxt": "^14.4.0",
+    "motion-v": "^2.12.0",
+    "nuxt": "^4.6.4",
+    "nuxt-og-image": "^7.0.7",
+    "tailwindcss": "^4.3.5",
+    "ufo": "^1.6.4"
+  },
+  "devDependencies": {
+    "@nuxt/eslint": "^1.17.0",
+    "eslint": "^10.15.0",
+    "eslint-plugin-better-tailwindcss": "^4.11.0",
+    "typescript": "^6.0.3",
+    "vue-tsc": "^3.3.14"
+  },
+  "packageManager": "pnpm@12.21.0"
 }

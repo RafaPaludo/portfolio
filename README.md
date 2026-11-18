@@ -1,75 +1,63 @@
-# Nuxt 3 Minimal Starter
+# Portfólio — Rafael Paludo
 
-Look at the [Nuxt 3 documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+Portfólio pessoal de Rafael Paludo, desenvolvido com Nuxt 4, Nuxt UI e Nuxt Content. O projeto apresenta informações sobre minha trajetória e reúne espaços para projetos e artigos.
 
-## Setup
+## Páginas
 
-Make sure to install the dependencies:
+- **Início (`/`)** — pronta e publicada. Apresentação e informações principais.
+- **Sobre (`/sobre`)** — pronta e publicada. Informações sobre mim.
+- **Projetos (`/projects`)** — em construção.
+- **Blog (`/blog`)** — em construção.
+
+## Requisitos
+
+- Node.js compatível com Nuxt 4
+- pnpm (versão definida pelo projeto: `12.21.0`)
+
+## Baixar o projeto
+
+Clone o repositório:
 
 ```bash
-# npm
-npm install
+git clone <URL_DO_REPOSITORIO>
+cd portfolio-nuxt3
+```
 
-# pnpm
+Ou baixe o projeto como arquivo ZIP pelo provedor Git e extraia os arquivos.
+
+## Instalar dependências
+
+```bash
 pnpm install
-
-# yarn
-yarn install
-
-# bun
-bun install
 ```
 
-## Development Server
+## Executar localmente
 
-Start the development server on `http://localhost:3000`:
+Inicie o servidor de desenvolvimento:
 
 ```bash
-# npm
-npm run dev
-
-# pnpm
-pnpm run dev
-
-# yarn
-yarn dev
-
-# bun
-bun run dev
+pnpm dev
 ```
 
-## Production
+Abra `http://localhost:3000` no navegador. O servidor atualiza a página automaticamente quando os arquivos são alterados.
 
-Build the application for production:
+## Build de produção
+
+Gere a versão de produção:
 
 ```bash
-# npm
-npm run build
-
-# pnpm
-pnpm run build
-
-# yarn
-yarn build
-
-# bun
-bun run build
+pnpm build
 ```
 
-Locally preview production build:
+Para visualizar localmente o build gerado:
 
 ```bash
-# npm
-npm run preview
-
-# pnpm
-pnpm run preview
-
-# yarn
-yarn preview
-
-# bun
-bun run preview
+pnpm preview
 ```
 
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+## Comandos adicionais
+
+```bash
+pnpm lint       # verifica o código com ESLint
+pnpm typecheck  # verifica os tipos TypeScript
+```

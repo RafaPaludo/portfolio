@@ -1,0 +1,24 @@
+title: Sobre mim
+description: Um pouco da minha trajetória como desenvolvedor full stack, dos desafios que encontrei e do que me inspira.
+content: |
+  Olá, sou **Rafael Paludo**, desenvolvedor full stack em Florianópolis. Há mais de seis anos trabalho com tecnologia, principalmente na criação de interfaces e sistemas web intuitivos e fáceis de usar.
+
+  Meu primeiro contato mais próximo com o desenvolvimento aconteceu na faculdade, quando tive a oportunidade de ensinar outros jovens em um projeto chamado "Code For". Comecei pelos fundamentos da web, como HTML e CSS, e, com o tempo, trabalhei em diferentes tipos de projetos: de e-mails responsivos a dashboards, lojas virtuais e sistemas para o setor financeiro.
+  
+  Ao longo dessa trajetória, aprofundei meus conhecimentos em desenvolvimento front-end, especialmente com Vue.js e Nuxt. Também passei a trabalhar com tecnologias que complementam essa área, como back-end, BFFs, bancos de dados e telemetria.
+
+  ### Minha filosofia
+
+  Gosto de entender bem o problema antes de começar a buscar soluções. Procuro descobrir o que realmente é necessário e, quando faz sentido, ir além: trazer criatividade, experimentar novas ideias e criar aquele momento que surpreende e dá vontade de continuar construindo. Para mim, o processo também deve ser prazeroso — e ver uma solução em produção, sendo usada por pessoas, é uma das partes mais gratificantes.
+
+  Embora eu não costume criar interfaces do zero, conheço princípios de design que me ajudam a avaliar não só a interface, mas também a solução como um todo: sua documentação e a facilidade de entendimento. Também uso ferramentas como Figma e Adobe. Gosto muito do ecossistema Vue.js e Nuxt, mas não me prendo a uma única tecnologia: já desenvolvi projetos com React, Angular, jQuery e outras ferramentas.
+
+  ### O que me motiva
+
+  Gosto de resolver problemas e valorizo tanto o caminho quanto a entrega. Aprender, exercitar a criatividade e explorar novas possibilidades são coisas que busco na vida profissional e pessoal. Ver um projeto em produção e saber que ele está sendo útil para alguém é muito gratificante.
+
+  ### Além do código
+
+  Adoro jogar, principalmente RPGs e jogos de tabuleiro.
+
+  Obrigado por chegar até aqui! Você pode conhecer alguns dos meus [projetos](/projects) ou [entrar em contato](/#contact) para conversarmos.

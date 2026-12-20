@@ -101,8 +101,8 @@ const formatDate = (dateString: string) => {
               size="sm"
               variant="link"
               color="neutral"
-              label="Copy link"
-              @click="copyToClipboard(articleLink, 'Article link copied to clipboard')"
+              label="Copiar link"
+              @click="copyToClipboard(articleLink, 'Link do artigo copiado para a área de transferência!')"
             />
           </div>
           <UContentSurround :surround />

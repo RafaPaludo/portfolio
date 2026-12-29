@@ -7,7 +7,7 @@ const routePath = computed(() => withoutTrailingSlash(route.path))
 const { data: page } = await useAsyncData(routePath.value, () =>
   queryCollection('blog').path(routePath.value).first()
 )
-if (!page.value) throw createError({ statusCode: 404, statusMessage: 'Pág ina não encontrada', fatal: true })
+if (!page.value) throw createError({ statusCode: 404, statusMessage: 'Página não encontrada', fatal: true })
 const { data: surround } = await useAsyncData(`${routePath.value}-surround`, () =>
   queryCollectionItemSurroundings('blog', routePath.value, {
     fields: ['description']
@@ -37,11 +37,12 @@ if (page.value.image) {
 const articleLink = computed(() => `${window?.location}`)
 
 const formatDate = (dateString: string) => {
-  return new Date(dateString).toLocaleDateString('pt-br', {
-    year: 'numeric',
-    month: 'short',
-    day: 'numeric'
-  })
+  const date = new Date(dateString)
+  const day = String(date.getUTCDate()).padStart(2, '0')
+  const month = date.toLocaleString('pt-BR', { month: 'short', timeZone: 'UTC' })
+  const year = date.getUTCFullYear()
+
+  return `${day} de ${month} de ${year}`
 }
 </script>
 
@@ -65,7 +66,7 @@ const formatDate = (dateString: string) => {
               -
             </span>
             <span v-if="page.minRead">
-              {{ page.minRead }} MIN READ
+              {{ page.minRead }} min. de leitura
             </span>
           </div>
           <NuxtImg
@@ -101,8 +102,8 @@ const formatDate = (dateString: string) => {
               size="sm"
               variant="link"
               color="neutral"
-              label="Copy link"
-              @click="copyToClipboard(articleLink, 'Article link copied to clipboard')"
+              label="Copiar link"
+              @click="copyToClipboard(articleLink, 'Link do artigo copiado para a área de transferência!')"
             />
           </div>
           <UContentSurround :surround />
